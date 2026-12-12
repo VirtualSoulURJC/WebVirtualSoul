@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang=es>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameGen | Virtual Soul</title>
+    <link rel="icon" type="image/png" href="/images/main/logovirtual_sq.png"> 
+    <link rel="stylesheet" type="text/css" href="/style.css?v=1.1.5">
+    <link rel="stylesheet" type="text/css" href="/slideshow.css?v=1.1.2">
+    <script src="https://kit.fontawesome.com/ad7fb6d33f.js" crossorigin="anonymous"></script>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bsky-embed/dist/bsky-embed.es.js" async></script>
+</head>
+    
+<body>
+    
+    <!-- Cabecera (incluye barra de navegación) -->
+    <header>
+        <img src="/images/main/logovirtual.png" style="filter: drop-shadow(8px 8px 6px black);">
+        <navbar>
+            <div>
+                <i class="fa-solid fa-house"></i>
+                <a href="/index.html">Inicio</a>
+            </div>
+            <div>
+                <img src="/images/main/gamegen-icon.svg">
+                <a href="/gamegen.html">GameGen</a>
+            </div>
+            <div>
+                <i class="fa-solid fa-newspaper"></i>
+                <a href="/noticias.html">Noticias</a>
+            </div>
+            <div>
+                <i class="fa-solid fa-envelope"></i>
+                <a href="/contacto.html">¿Quiénes somos?</a>
+            </div>
+        </navbar>
+    </header>
+    
+    <!-- Cuerpo (body) -->
+    <maincontainer>
+    <main>
+        <h1>PRÓXIMA EDICIÓN: GameGen 12</h1>
+        <p>¡Ya están en marcha los preparativos para la próxima gran edición de este apasionante evento: GameGen 12!</p>
+        <img src="images/gamegen12/gamegen12_banner.png" class="main">
+        <p>La 12ª edición de este evento tomará lugar los próximos 2, 3 y 4 de marzo, con sus clasicas ponencias, torneos, demos y concursos.</p>
+        <a href="gamegen11.html" class="btn"><i class="fa-solid fa-link"></i> ¡Descubre más aquí!</a>
+        <h1>¿Qué es la GameGen?</h1>
+        <p>La GameGen es el <strong>evento insignia de Virtual Soul</strong>, celebrado anualmente a finales del invierno en el campus de Móstoles de la Universidad Rey Juan Carlos. Este evento se ha consolidado como una <strong>cita ineludible para los amantes y profesionales del mundo de los videojuegos.</strong></p>
+        <p style="font-size: 20px; font-weight: 500;"><strong>Pero, ¿qué hace a la GameGen tan especial?</strong></p>
+        <p>El principal objetivo de la GameGen es acercar a estudiantes, profesionales y aficionados de los videojuegos en un evento, celebrando la industria de videojuegos española. Para ello, se celebran ponencias acerca de temas relacionados con el mundo de los videojuegos, una exposición de demos donde desarrolladores/as y equipos Indie de todos los tamaños dan a conocer sus videojuegos y proyectos en desarrollo, y una selección de torneos de videojuegos organizados por los miembros de la asociación, en la que los participantes pueden competir por premios exclusivos del evento. Pero eso no es todo, también previo al evento se celebran competiciones como la GameJam, donde varios equipos competirán en un emocionante desafío por crear el mejor videojuego en un tiempo muy limitado o la GameCept, un concurso de arte conceptual que destaca la importancia del diseño y la estética en los videojuegos.</p>
+        <p>A continuación se muestran algunas fotos hechas durante la realización de la edición pasada:</p>
+        
+        <div class="container">
+                <div class="mySlides">
+                    <img class="slideshow" src="images/slideshow/slides_1.jpg">
+                </div>
+
+                <div class="mySlides">
+                    <img class="slideshow" src="images/slideshow/slides_2.jpg">
+                </div>
+
+                <div class="mySlides">
+                    <img class="slideshow" src="images/slideshow/slides_3.jpg">
+                </div>
+    
+                <div class="mySlides">
+                    <img class="slideshow" src="images/slideshow/slides_4.jpg">
+                </div>
+
+                <div class="mySlides">
+                    <img class="slideshow" src="images/slideshow/slides_5.jpg">
+                </div>
+    
+                <div class="mySlides">
+                    <img class="slideshow" src="images/slideshow/slides_6.jpg">
+                </div>
+    
+                <a class="prev" onclick="plusSlides(-1)">❮</a>
+                <a class="next" onclick="plusSlides(1)">❯</a>
+
+                <div class="caption-container">
+                    <p id="caption"></p>
+                </div>
+
+            <div class="row">
+                <div class="column">
+                    <img class="demo cursor" src="images/slideshow/slides_1.jpg" style="width:100%" onclick="currentSlide(1)" alt="Concierto de apertura de la GameGen 11">
+                </div>
+                <div class="column">
+                    <img class="demo cursor" src="images/slideshow/slides_2.jpg" style="width:100%" onclick="currentSlide(2)" alt="Ponencia en curso">
+                </div>
+                <div class="column">
+                    <img class="demo cursor" src="images/slideshow/slides_3.jpg" style="width:100%" onclick="currentSlide(3)" alt="Zona de demos">
+                </div>
+                <div class="column">
+                    <img class="demo cursor" src="images/slideshow/slides_4.jpg" style="width:100%" onclick="currentSlide(4)" alt="Torneos de la GameGen 11">
+                </div>
+                <div class="column">
+                    <img class="demo cursor" src="images/slideshow/slides_5.jpg" style="width:100%" onclick="currentSlide(5)" alt="Estudiantes ganadores de la GameJam">
+                </div>    
+                <div class="column">
+                    <img class="demo cursor" src="images/slideshow/slides_6.jpg" style="width:100%" onclick="currentSlide(6)" alt="Concierto de clausura de la GameGen 11">
+                </div>
+            </div>
+        </div>
+
+        <h1>Ediciones anteriores</h1>
+        <p>La GameGen se lleva celebrando de forma ininterrumpida desde la fundación de la asociación, y con la excepción de la sexta edición, que se celebró de forma online debido a la pandemia, siempre se ha celebrado de forma presencial. Abajo encontrarás información detallada sobre cada edición.</p>
+        <a href="gamegen11.html" class="btn">GameGen 11 (2026)</a>
+        <a href="gamegenx.html" class="btn">GameGen X (2025)</a>
+        <a href="gamegen9.html" class="btn">GameGen 9 (2024)</a>
+        <a href="gamegen8.html" class="btn">GameGen 8 (2023)</a>
+        <a href="gamegen7.html" class="btn">GameGen 7 (2022)</a>
+        <a href="gamegen6.html" class="btn">GameGen 6 (2021, edición online)</a>
+        <a href="gamegen5.html" class="btn">GameGen 5 (2020)</a>
+    </main>
+    
+    <sidebar>
+        <h2><i class="fa-brands fa-instagram"></i> Últimas publicaciones</h2>
+                <div class="sk-instagram-feed" data-embed-id="25735302"></div><script src="https://widgets.sociablekit.com/instagram-feed/widget.js" defer></script>
+    </sidebar>
+    </maincontainer>
+    
+    <!-- Pie de página (footer) -->
+    <footer>
+        <p>Virtual Soul | <span id="currentYear"></span></p>
+        <a href="https://twitter.com/virtual_souls" class="icon"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="https://bsky.app/profile/virtual-soul.bsky.social" class="icon"><i class="fa-brands fa-bluesky"></i></a>
+        <a href="https://www.instagram.com/virtualsoulurjc" class="icon"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://www.tiktok.com/@virtual_souls" class="icon"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="https://www.twitch.tv/virtualsoulvs" class="icon"><i class="fa-brands fa-twitch"></i></a>
+        <a href="https://www.youtube.com/channel/UCQq-Bo6SOfQBf6mDu0MTEeA" class="icon"><i class="fa-brands fa-youtube"></i></a>
+        <p></p>
+    </footer>
+    
+    <!-- Script para obtener el año actual -->
+    <script>
+        var currentYear = new Date().getFullYear();
+        document.getElementById("currentYear").textContent = currentYear;
+    </script>
+
+    <script src="slideshow-script.js"></script>
+    
+</body>
+</html>

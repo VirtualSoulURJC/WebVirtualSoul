@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang=es>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todos los eventos | Virtual Soul</title>
+    <link rel="icon" type="image/png" href="/images/main/logovirtual_sq.png"> 
+    <link rel="stylesheet" type="text/css" href="/style.css?v=1.1.5">
+    <link rel="stylesheet" type="text/css" href="/slideshow.css">
+    <script src="https://kit.fontawesome.com/ad7fb6d33f.js" crossorigin="anonymous"></script>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bsky-embed/dist/bsky-embed.es.js" async></script>
+</head>
+    
+<body>
+    
+    <!-- Cabecera (incluye barra de navegación) -->
+    <header>
+        <img src="/images/main/logovirtual.png" style="filter: drop-shadow(8px 8px 6px black);">
+        <navbar>
+            <div>
+                <i class="fa-solid fa-house"></i>
+                <a href="/index.html">Inicio</a>
+            </div>
+            <div>
+                <img src="/images/main/gamegen-icon.svg">
+                <a href="/gamegen.html">GameGen</a>
+            </div>
+            <div>
+                <i class="fa-solid fa-newspaper"></i>
+                <a href="/noticias.html">Noticias</a>
+            </div>
+            <div>
+                <i class="fa-solid fa-envelope"></i>
+                <a href="/contacto.html">¿Quiénes somos?</a>
+            </div>
+        </navbar>
+    </header>
+    
+    <!-- Cuerpo (body) -->
+    <maincontainer>
+    <main>
+        <h1>Eventos Virtual Soul | Curso 2025-26</h1>
+        <h1>Eventos Virtual Soul | Curso 2024-25</h1>
+        <a class="event" href="/events/springfest25.html">
+            <div class="subart">
+                <img src="/images/events/Springfest25.jpg">
+                <h3>Springfest 2025</h3>
+            </div>
+            <p>¡Virtual Soul trae de regreso uno de los eventos más aclamados de nuestro campus! Este evento, centrado en la solidaridad, convivencia y comunidad universitaria, regresa por primera vez desde 2018.</p>
+        </a>
+        <a class="event" href="/events/TCGP.html">
+            <div class="subart">
+                <img src="/images/events/tcgp.jpg">
+                <h3>TCGP</h3>
+            </div>
+            <p>¿Te apasionan los juegos de cartas coleccionables? ¿Quieres aprender nuevas estrategias y mejorar tus habilidades? ¡Entonces este evento es para ti!</p>
+        </a>
+        <a class="event" href="/events/platapez.html">
+            <div class="subart">
+                <img src="/images/events/platapez.jpg">
+                <h3>Plata Pez Jam (1ª edición)</h3>
+            </div>
+            <p>¡Sumérgete en una Jam diferente! Por primera vez, Virtual Soul presenta una jam sin jurado, sin competitividad y sin premios, pero rebosante de creatividad.</p>
+        </a>
+        <a class="event" href="/events/versus24.html">
+            <div class="subart">
+                <img src="/images/events/VSversus24.jpg">
+                <h3>Virtual Soul VERSUS</h3>
+            </div>
+            <p>¡Llega Virtual Soul Versus! ¿Te gustaría jugar Smash competitivo con otros principiantes? ¿Competir en Mario Kart con gente de tu nivel? ¿O prefieres otros juegos de pelea o plataformas?</p>
+        </a>
+        <a class="event" href="/events/er2024.html">
+            <div class="subart">
+                <img src="/images/events/er2024_poster.jpg">
+                <h3>Escape Room 2024 - El asesino de la Máscara</h3>
+            </div>
+            <p>Un día estabas tan tranquilo en la oficina cuando recibes una llamada de tu jefe... Al parecer, han incriminado a un inocente por un asesinato. El padre del condenado ha contratado a nuestra agencia para encontrar al verdadero culpable y demostrar la inocencia de su hijo.</p>
+        </a>
+        <a class="event" href="/events/rgf2024.html">
+            <div class="subart">
+                <img src="/images/events/rgf2024.png">
+                <h3>Retro Game Festival (1ª edición)</h3>
+            </div>
+            <p>¡Virtual Soul presenta como gran novedad el evento Retro Game Festival! ¡Pásatelo en grande probando los mejores videojuegos abarcando todas las épocas, y conoce a gente del campus! Además, se disputarán una selección de torneos a lo largo de toda la jornada, con obsequios para los ganadores :)</p>
+        </a>
+    </main>
+    
+    <sidebar>
+        <h2><i class="fa-brands fa-instagram"></i> Últimas publicaciones</h2>
+                <div class="sk-instagram-feed" data-embed-id="25735302"></div><script src="https://widgets.sociablekit.com/instagram-feed/widget.js" defer></script>
+    </sidebar>
+    </maincontainer>
+    
+    <!-- Pie de página (footer) -->
+    <footer>
+        <p>Virtual Soul | <span id="currentYear"></span></p>
+        <a href="https://twitter.com/virtual_souls" class="icon"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="https://bsky.app/profile/virtual-soul.bsky.social" class="icon"><i class="fa-brands fa-bluesky"></i></a>
+        <a href="https://www.instagram.com/virtualsoulurjc" class="icon"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://www.tiktok.com/@virtual_souls" class="icon"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="https://www.twitch.tv/virtualsoulvs" class="icon"><i class="fa-brands fa-twitch"></i></a>
+        <a href="https://www.youtube.com/channel/UCQq-Bo6SOfQBf6mDu0MTEeA" class="icon"><i class="fa-brands fa-youtube"></i></a>
+        <p></p>
+    </footer>
+    
+    <!-- Script para obtener el año actual -->
+    <script>
+        var currentYear = new Date().getFullYear();
+        document.getElementById("currentYear").textContent = currentYear;
+    </script>
+    
+</body>
+</html>

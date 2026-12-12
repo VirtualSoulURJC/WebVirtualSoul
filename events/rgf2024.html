@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang=es>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameGen | Virtual Soul</title>
+    <link rel="icon" type="image/png" href="/images/main/logovirtual_sq.png"> 
+    <link rel="stylesheet" type="text/css" href="/style.css?v=1.1.5">
+    <link rel="stylesheet" type="text/css" href="/slideshow.css">
+    <script src="https://kit.fontawesome.com/ad7fb6d33f.js" crossorigin="anonymous"></script>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bsky-embed/dist/bsky-embed.es.js" async></script>
+</head>
+    
+<body>
+    
+    <!-- Cabecera (incluye barra de navegación) -->
+    <header>
+        <img src="/images/main/logovirtual.png" style="filter: drop-shadow(8px 8px 6px black);">
+        <navbar>
+            <div>
+                <i class="fa-solid fa-house"></i>
+                <a href="/index.html">Inicio</a>
+            </div>
+            <div>
+                <img src="/images/main/gamegen-icon.svg">
+                <a href="/gamegen.html">GameGen</a>
+            </div>
+            <div>
+                <i class="fa-solid fa-newspaper"></i>
+                <a href="/noticias.html">Noticias</a>
+            </div>
+            <div>
+                <i class="fa-solid fa-envelope"></i>
+                <a href="/contacto.html">¿Quiénes somos?</a>
+            </div>
+        </navbar>
+    </header>
+    
+    <!-- Cuerpo (body) -->
+    <maincontainer>
+    <main>
+        <h1>Retro Game Festival 2024</h1>
+        <img src="/images/events/rgf2024.png" class="main">
+        <p>¡Virtual Soul presenta como gran novedad el evento <b>Retro Game Festival</b>!</p>
+        <p>¡Pásatelo en grande probando los mejores videojuegos abarcando todas las épocas, y conoce a gente del campus! Además, se disputarán una selección de torneos a lo largo de toda la jornada, con obsequios para los ganadores :)</p>
+        <h1>Información</h1>
+        <h4>Dónde:</h4>
+        <p>Aulario 1 Aula 003, en el Campus de Móstoles de la URJC.</p>
+        <h4>Cuándo:</h4>
+        <p>Miércoles 11 de septiembre de 2024, desde las 10:00 hasta las 18:00.</p>
+        <h4>Cómo:</h4>
+        <p>El acceso es totalmente <b>libre y gratuito.</b> ¡Tráete a tus amig@s y rétalos a los juegos más alocados!</p>
+
+
+    </main>
+    
+    <sidebar>
+        <h2><i class="fa-brands fa-instagram"></i> Últimas publicaciones</h2>
+                <div class="sk-instagram-feed" data-embed-id="25735302"></div><script src="https://widgets.sociablekit.com/instagram-feed/widget.js" defer></script>
+    </sidebar>
+    </maincontainer>
+    
+    <!-- Pie de página (footer) -->
+    <footer>
+        <p>Virtual Soul | <span id="currentYear"></span></p>
+        <a href="https://twitter.com/virtual_souls" class="icon"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="https://bsky.app/profile/virtual-soul.bsky.social" class="icon"><i class="fa-brands fa-bluesky"></i></a>
+        <a href="https://www.instagram.com/virtualsoulurjc" class="icon"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://www.tiktok.com/@virtual_souls" class="icon"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="https://www.twitch.tv/virtualsoulvs" class="icon"><i class="fa-brands fa-twitch"></i></a>
+        <a href="https://www.youtube.com/channel/UCQq-Bo6SOfQBf6mDu0MTEeA" class="icon"><i class="fa-brands fa-youtube"></i></a>
+        <p></p>
+    </footer>
+    
+    <!-- Script para obtener el año actual -->
+    <script>
+        var currentYear = new Date().getFullYear();
+        document.getElementById("currentYear").textContent = currentYear;
+    </script>
+    
+</body>
+</html>

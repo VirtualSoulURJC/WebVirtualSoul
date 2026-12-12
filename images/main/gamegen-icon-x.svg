@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="377.95276"
+   height="377.95276"
+   viewBox="0 0 99.999997 100"
+   version="1.1"
+   id="svg1"
+   inkscape:export-filename="../../Desktop/VirtualSoul_hero.png"
+   inkscape:export-xdpi="90"
+   inkscape:export-ydpi="90"
+   inkscape:version="1.4 (e7c3feb1, 2024-10-09)"
+   sodipodi:docname="VS_nuevoBannerRedes.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#111111"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="1"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showguides="true"
+     inkscape:zoom="0.50529933"
+     inkscape:cx="4069.8649"
+     inkscape:cy="727.29169"
+     inkscape:window-width="2560"
+     inkscape:window-height="1274"
+     inkscape:window-x="0"
+     inkscape:window-y="25"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="layer1">
+    <inkscape:page
+       x="0"
+       y="0"
+       width="100"
+       height="100"
+       id="page3"
+       margin="0"
+       bleed="0"
+       inkscape:export-filename="../../Documents/GitHub/WebVirtualSoul/Documents/GitHub/WebVirtualSoul/Documents/GitHub/WebVirtualSoul/Documents/GitHub/WebVirtualSoul/Documents/GitHub/WebVirtualSoul/Documents/GitHub/WebVirtualSoul/images/main/gamegen-icon-x.svg"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Capa 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-1401.8666)">
+    <path
+       id="path13"
+       style="font-weight:bold;font-size:323.678px;font-family:'Myriad Pro';-inkscape-font-specification:'Myriad Pro Bold';letter-spacing:0px;fill:#ffffff;fill-opacity:1;stroke-width:1.28996;paint-order:stroke fill markers"
+       d="m 1413.8961,15.360887 21.3108,29.685274 c 0.7206,-2.669731 2.1888,-5.197597 4.4107,-7.28667 2.8646,-2.693516 6.6656,-4.326141 10.7066,-4.597947 0.033,-0.0023 0.066,-0.0023 0.099,-0.0043 -1.1956,-2.073697 -2.4077,-4.184862 -3.6798,-6.320697 l -7.2327,-11.475699 z m 51.3806,0 -6.4788,11.192202 c -1.289,2.237322 -2.5236,4.558942 -3.768,6.918928 3.1515,0.630621 6.0793,2.101467 8.4042,4.287474 l -4.7708,4.485778 c -1.8917,-1.782599 -4.4592,-2.786249 -7.1375,-2.790004 -4.5733,-1.21e-4 -8.5767,2.887952 -9.7605,7.041509 -1.1835,4.153581 0.7476,8.536769 4.7082,10.686738 3.9606,2.150142 8.9635,1.531185 12.1975,-1.509301 l -7.1452,-6.718256 h 14.7499 l -0.3962,-0.584979 24.2591,-33.010089 z m 2.8358,36.307454 c -0.5905,3.192318 -2.2088,6.162404 -4.6784,8.484549 -2.9149,2.740544 -6.6325,4.263942 -10.441,4.575231 1.3066,2.516859 2.6433,5.019622 4.1473,7.443798 l 7.3833,12.467229 h 25.9165 z m -32.7275,1.813621 -22.092,31.157186 h 25.1631 l 6.9312,-12.467229 c 1.3109,-2.465215 2.7006,-4.933541 4.0552,-7.506746 -3.5914,-0.418746 -7.0673,-1.91998 -9.8245,-4.512283 -2.0503,-1.927748 -3.4611,-4.229157 -4.233,-6.670928 z" />
+  </g>
+</svg>

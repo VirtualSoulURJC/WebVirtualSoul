@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang=es>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Virtual Soul</title>
+    <link rel="icon" type="image/png" href="/images/main/logovirtual_sq.png"> 
+    <link rel="stylesheet" type="text/css" href="/style.css?v=1.1.5">
+    <link rel="stylesheet" type="text/css" href="/slideshow.css">
+    <script src="https://kit.fontawesome.com/ad7fb6d33f.js" crossorigin="anonymous"></script>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bsky-embed/dist/bsky-embed.es.js" async></script>
+</head>
+
+<body>
+    
+    <!-- Cabecera (incluye barra de navegación) -->
+    <header>
+        <img src="/images/main/logovirtual.png" style="filter: drop-shadow(8px 8px 6px black);">
+        <navbar>
+            <div>
+                <i class="fa-solid fa-house"></i>
+                <a href="/index.html">Inicio</a>
+            </div>
+            <div>
+                <img src="/images/main/gamegen-icon.svg">
+                <a href="/gamegen.html">GameGen</a>
+            </div>
+            <div>
+                <i class="fa-solid fa-newspaper"></i>
+                <a href="/noticias.html">Noticias</a>
+            </div>
+            <div>
+                <i class="fa-solid fa-envelope"></i>
+                <a href="/contacto.html">¿Quiénes somos?</a>
+            </div>
+        </navbar>
+    </header>
+    
+    <!-- Cuerpo (body) -->
+    <maincontainer>
+    <main>
+        <h1>¿Quiénes somos?</h1>
+        <img src="images/main/logovirtual_hor.png" class="main">
+        <p>Virtual Soul es una asociación dedicada al videojuego, fundada en 2015 por estudiantes del grado en Diseño y Desarrollo de Videojuegos de la Universidad Rey Juan Carlos, y compuesta en la actualidad por apasionados por los videojuegos, y todo aquello relacionado con este campo.</p>
+        <p>Nuestro objetivo siempre ha sido promover y divulgar sobre la industria del videojuego y todas sus ramas, tanto artísticas como técnicas; además de crear una comunidad apasionada y comprometida con esta disciplina. Por ello organizamos numerosos eventos a lo largo de todo el curso, como talleres, visitas, torneos e incluso escape rooms. Pero sin duda el más importante es la GameGen, un evento donde traemos a gente experta en el videojuego para que nos hablen sobre sus experiencias o nos enseñen tecnologías o datos interesantes, y donde además, se realizan otras muchas actividades.</p>
+        <p>¡Esperamos verte pronto por nuestro campus!</p>
+        <p><i>~ Equipo directivo de Virtual Soul</i></p>
+        <h1>¿Dónde estamos?</h1>
+        <img src="images/main/mapa-urjc.png" class="main">
+        <p>Estamos ubicados en Sótano 006 del Laboratorio III del campus de Móstoles de la Universidad Rey Juan Carlos. Normalmente esta se encuentra cerrada, por lo que si tienes alguna consulta que realizarnos o deseas inscribirte, contáctanos primero por correo electrónico usando el enlace de la parte inferior. ¡Gracias!</p>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7499.440303049831!2d-3.8789601125765305!3d40.3351535319492!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd418fee4053075b%3A0xf19ecee0ccca9328!2sLaboratorio%20III!5e0!3m2!1ses!2ses!4v1702680656020!5m2!1ses!2ses" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <h1>¿Quieres más información?</h1>
+        <a href="mailto:virtualsoulurjc@gmail.com" class="btn"><i class="fa-solid fa-envelope"></i> Envíanos un correo...</a>
+        <p>...o contacta con nosotros por medio de una de nuestras redes sociales. Todos los enlaces los encontrarás al final de la página.</p>
+        <h1>GameGenX - Presskit</h1>
+        <a href="/images/VirtualSoul_presskit.zip" class="btn"><i class="fa-solid fa-folder"></i> Presskit (archivo ZIP, 2.6 MB)</a>
+    </main>
+    
+    <sidebar>
+        <h2><i class="fa-brands fa-instagram"></i> Últimas publicaciones</h2>
+                <div class="sk-instagram-feed" data-embed-id="25735302"></div><script src="https://widgets.sociablekit.com/instagram-feed/widget.js" defer></script>
+    </sidebar>
+    </maincontainer>
+    
+    <!-- Pie de página (footer) -->
+    <footer>
+        <p>Virtual Soul | <span id="currentYear"></span></p>
+        <a href="https://twitter.com/virtual_souls" class="icon"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="https://bsky.app/profile/virtual-soul.bsky.social" class="icon"><i class="fa-brands fa-bluesky"></i></a>
+        <a href="https://www.instagram.com/virtualsoulurjc" class="icon"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://www.tiktok.com/@virtual_souls" class="icon"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="https://www.twitch.tv/virtualsoulvs" class="icon"><i class="fa-brands fa-twitch"></i></a>
+        <a href="https://www.youtube.com/channel/UCQq-Bo6SOfQBf6mDu0MTEeA" class="icon"><i class="fa-brands fa-youtube"></i></a>
+        <p></p>
+    </footer>
+    
+    <!-- Script para obtener el año actual -->
+    <script>
+        var currentYear = new Date().getFullYear();
+        document.getElementById("currentYear").textContent = currentYear;
+    </script>
+    
+</body>
+</html>

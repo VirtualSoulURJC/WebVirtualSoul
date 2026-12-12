@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang=es>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameCept 8ª edición | Virtual Soul</title>
+    <link rel="icon" type="image/png" href="/images/main/logovirtual_sq.png"> 
+    <link rel="stylesheet" type="text/css" href="/style.css?v=1.1.5">
+    <link rel="stylesheet" type="text/css" href="/slideshow.css">
+    <script src="https://kit.fontawesome.com/ad7fb6d33f.js" crossorigin="anonymous"></script>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bsky-embed/dist/bsky-embed.es.js" async></script>
+</head>
+    
+<body>
+    
+    <!-- Cabecera (incluye barra de navegación) -->
+    <header>
+        <img src="/images/main/logovirtual.png" style="filter: drop-shadow(8px 8px 6px black);">
+        <navbar>
+            <div>
+                <i class="fa-solid fa-house"></i>
+                <a href="/index.html">Inicio</a>
+            </div>
+            <div>
+                <img src="/images/main/gamegen-icon.svg">
+                <a href="/gamegen.html">GameGen</a>
+            </div>
+            <div>
+                <i class="fa-solid fa-newspaper"></i>
+                <a href="/noticias.html">Noticias</a>
+            </div>
+            <div>
+                <i class="fa-solid fa-envelope"></i>
+                <a href="/contacto.html">¿Quiénes somos?</a>
+            </div>
+        </navbar>
+    </header>
+    
+    <!-- Cuerpo (body) -->
+    <maincontainer>
+    <main>
+        <h1>GameCept GameGen X</h1>
+        <img src="/images/gamegenX/gx-gamecept-anuncio.jpg" class="main">
+        <p style="font-size: 20px; font-weight: 700;">¡Demuestra tu talento artístico en un emocionante concurso de concept art!</p>
+        <p>Virtual Soul presenta un año más su concurso de concept art GameCept, este año en su octava edición. Si eres un/a artista y quieres demostrar tus habilidades y creatividad a la hora de plantear y crear tu propio personaje, ¡este es tu concurso!</p>
+        <h4>¿Quién puede participar?</h4>
+        <p>Puede participar cualquier persona mayor de 16 años, siempre y cuando pertenezca al ámbito de la Comunidad de Madrid.</p>
+        <p>Toda la información detallada junto a las bases del concurso están descritas en el siguiente documento:</p>
+        <a href="/docs/GameCept8_BasesConcurso.pdf" class="btn"><i class="fa-solid fa-file"></i> Acceso a las bases de la GameCept</a>
+        <h1>Información general</h1>
+        <h4>Cuándo:</h4>
+        <p>El concurso dará comienzo el día 5 de enero de 2025, que será cuando anunciemos el tema de esta edición. Los/as participantes tendrán hasta el día 9 de febrero a las 23:59 (CET, hora peninsular) para entregar sus trabajos.</p>
+        <h4>Qué:</h4>
+        <p>Cada participante deberá enviar los siguientes dibujos en formato PNG:</p>
+        <ul>
+            <li><strong>Turnaround del personaje:</strong> vista frontal y lateral.</li>
+            <li><strong>Ilustración libre del personaje:</strong> preferiblemente en acción.</li>
+        </ul>
+        <p>Cualquier explicación añadida sobre interpretaciones personales que se consideren necesarias por parte del artista pueden ser enviadas también y la ausencia de estas no será penalizado en ningún momento.</p>
+        <h4>Cómo:</h4>
+        <p>La entrega se realizará a través de WeTransfer o similares (ej. MEGA) a la dirección de correo <a href="mailto:gamecept@virtualsoul.es">gamecept@virtualsoul.es</a> indicando "Concurso GameCept" como asunto del mensaje. En él se debe proporcionar la siguiente información:</p>
+        <ul>
+            <li>Nombre y apellidos</li>
+            <li>DNI/NIE</li>
+            <li>Alias (si se posee uno y se desea compartir)</li>
+        </ul>
+        <p>¡Para resolver cualquier duda que tengas no dudes en contactar con nosotros ^-^!</p>
+    </main>
+    
+    <sidebar>
+        <h2><i class="fa-brands fa-instagram"></i> Últimas publicaciones</h2>
+                <div class="sk-instagram-feed" data-embed-id="25735302"></div><script src="https://widgets.sociablekit.com/instagram-feed/widget.js" defer></script>
+    </sidebar>
+    </maincontainer>
+    
+    <!-- Pie de página (footer) -->
+    <footer>
+        <p>Virtual Soul | <span id="currentYear"></span></p>
+        <a href="https://twitter.com/virtual_souls" class="icon"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="https://bsky.app/profile/virtual-soul.bsky.social" class="icon"><i class="fa-brands fa-bluesky"></i></a>
+        <a href="https://www.instagram.com/virtualsoulurjc" class="icon"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://www.tiktok.com/@virtual_souls" class="icon"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="https://www.twitch.tv/virtualsoulvs" class="icon"><i class="fa-brands fa-twitch"></i></a>
+        <a href="https://www.youtube.com/channel/UCQq-Bo6SOfQBf6mDu0MTEeA" class="icon"><i class="fa-brands fa-youtube"></i></a>
+        <p></p>
+    </footer>
+    
+    <!-- Script para obtener el año actual -->
+    <script>
+        var currentYear = new Date().getFullYear();
+        document.getElementById("currentYear").textContent = currentYear;
+    </script>
+    
+</body>
+</html>

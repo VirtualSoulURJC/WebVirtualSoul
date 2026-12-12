@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang=es>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Sorteos y concursos GameGenX | Virtual Soul</title>
+    <link rel="icon" type="image/png" href="/images/main/logovirtual_sq.png"> 
+    <link rel="stylesheet" type="text/css" href="/style.css?v=1.1.5">
+    <link rel="stylesheet" type="text/css" href="/slideshow.css">
+    <script src="https://kit.fontawesome.com/ad7fb6d33f.js" crossorigin="anonymous"></script>
+</head>
+    
+<body>
+    
+    <!-- Cabecera (incluye barra de navegación) -->
+    <header>
+        <img src="/images/main/logovirtual.png" style="filter: drop-shadow(8px 8px 6px black);">
+        <navbar>
+            <div>
+                <i class="fa-solid fa-house"></i>
+                <a href="/index.html">Inicio</a>
+            </div>
+            <div>
+                <img src="/images/main/gamegen-icon.svg">
+                <a href="/gamegen.html">GameGen</a>
+            </div>
+            <div>
+                <i class="fa-solid fa-newspaper"></i>
+                <a href="/noticias.html">Noticias</a>
+            </div>
+            <div>
+                <i class="fa-solid fa-envelope"></i>
+                <a href="/contacto.html">¿Quiénes somos?</a>
+            </div>
+        </navbar>
+    </header>
+    
+    <!-- Cuerpo (body) -->
+    <maincontainer>
+    <main>
+        <h1>Sorteos y concursos GameGenX</h1>
+        <p style="font-size: 20px; font-weight: 600;">¡Consigue premios de la mano de la GameGenX!</p>
+        
+        <h1>Sorteo de Redes</h1>
+        <img src="/images/gamegenX/gx-sorteoredes.jpg" class="main">
+        <p style="font-size: 20px;">¡GANA UNA COPIA DE #UntilDawn!</p>
+        <p>Estos son los pasos a realizar para participar en el sorteo:</p>
+        <ol>
+            <li>Sigue a VirtualSoul en la red social seleccionada.</li>
+            <li>Comenta con el hashtag #GameGenX.</li>
+            <li>Etiqueta a un/a amigo/a y dinos por qué quieres venir a la GameGenX.</li>
+        </ol>
+        <p>✨ ¡Aumenta tus probabilidades de ganar repitiendo este proceso en otras redes!</p>
+        <a href="/docs/GameGenX_BasesSorteoRedes.pdf" class="btn"><i class="fa-solid fa-file"></i> BASES: Sorteo de Redes</a>
+
+        <h1>Concurso de fotografía</h1>
+        <img src="/images/gamegenX/gx-concursofotografia.jpg" class="main">
+        <p>Fotos</p>
+        <a href="/docs/GameGenX_BasesConcursoFotografia.pdf" class="btn"><i class="fa-solid fa-file"></i> BASES: Sorteo de fotografía</a>
+
+        <h1>Sorteo de Demos</h1>
+        <img src="/images/gamegenX/gx-sorteodemos.jpg" class="main">
+        <p style="font-size: 20px;">¡Juega demos y gana una de las 8 claves que sorteamos de juegos clásicos de Tequila Works!</p>
+        <ol>
+            <li>Acercate hasta la mesa de VirtualSoul y consigue un papel de sellos.</li>
+            <li>Pásate por todas las demos y rellena el papel.</li>
+            <li>Y finalmente lleva el papel completo de nuevo a la urna de la mesa de VirtualSoul</li>
+        </ol>
+        <a href="/docs/GameGenX_BasesSorteoDemos.pdf" class="btn"><i class="fa-solid fa-file"></i> BASES: Sorteo de Demos</a>
+        
+    </main>
+    
+    <sidebar>
+        <h2><i class="fa-solid fa-link"></i> Enlaces rápidos</h2>
+        <a href="/gamegenX.html" class="btn">GameGen X</a><br>
+		<a href="/gamegenX/gx-torneos.html" class="btn">Torneos GameGen X</a><br>
+        <a href="/gamegenX/gx-gamejam.html" class="btn">GameJam 5ª edición</a><br>
+		<a href="/gamegenX/gx-gamecept.html" class="btn">GameCept 8ª edición</a><br>
+		<a href="/gamegenX/gx-demos.html" class="btn">Demos GameGen X</a><br>
+
+        
+        <h2><i class="fa-brands fa-bluesky"></i> Últimas publicaciones</h2>
+        <bsky-embed
+            username="virtual-soul.bsky.social"
+            mode="dark"
+            limit="5"
+            link-target="_blank"
+            link-image="true"
+            load-more="true"
+            custom-styles=".border-slate-300 { border-color: white; }"
+            disable-styles="false"
+        ></bsky-embed>
+    </sidebar>
+    </maincontainer>
+    
+    <!-- Pie de página (footer) -->
+    <footer>
+        <p>Virtual Soul | <span id="currentYear"></span></p>
+        <a href="https://twitter.com/virtual_souls" class="icon"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="https://bsky.app/profile/virtual-soul.bsky.social" class="icon"><i class="fa-brands fa-bluesky"></i></a>
+        <a href="https://www.instagram.com/virtualsoulurjc" class="icon"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://www.tiktok.com/@virtual_souls" class="icon"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="https://www.twitch.tv/virtualsoulvs" class="icon"><i class="fa-brands fa-twitch"></i></a>
+        <a href="https://www.youtube.com/channel/UCQq-Bo6SOfQBf6mDu0MTEeA" class="icon"><i class="fa-brands fa-youtube"></i></a>
+        <p></p>
+    </footer>
+    
+    <!-- Script para obtener el año actual -->
+    <script>
+        var currentYear = new Date().getFullYear();
+        document.getElementById("currentYear").textContent = currentYear;
+    </script>
+
+    <!-- Script para los desplegables -->
+    <script>
+        document.querySelector(".dropbtn1").addEventListener("click", function () {
+          let div = document.getElementById("drop1");
+          div.style.display = div.style.display === "block" ? "none" : "block";
+        });
+        document.querySelector(".dropbtn2").addEventListener("click", function () {
+          let div = document.getElementById("drop2");
+          div.style.display = div.style.display === "block" ? "none" : "block";
+        });
+        document.querySelector(".dropbtn3").addEventListener("click", function () {
+          let div = document.getElementById("drop3");
+          div.style.display = div.style.display === "block" ? "none" : "block";
+        });
+    </script>
+    
+</body>
+</html>

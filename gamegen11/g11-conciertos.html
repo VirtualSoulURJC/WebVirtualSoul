@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang=es>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conciertos GameGen11 | Virtual Soul</title>
+    <link rel="icon" type="image/png" href="/images/main/logovirtual_sq.png"> 
+    <link rel="stylesheet" type="text/css" href="/style.css?v=1.1.5">
+    <link rel="stylesheet" type="text/css" href="/slideshow.css">
+    <script src="https://kit.fontawesome.com/ad7fb6d33f.js" crossorigin="anonymous"></script>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bsky-embed/dist/bsky-embed.es.js" async></script>
+</head>
+    
+<body>
+    
+    <!-- Cabecera (incluye barra de navegación) -->
+    <header>
+        <img src="/images/main/logovirtual.png" style="filter: drop-shadow(8px 8px 6px black);">
+        <navbar>
+            <div>
+                <i class="fa-solid fa-house"></i>
+                <a href="/index.html">Inicio</a>
+            </div>
+            <div>
+                <img src="/images/main/gamegen-icon.svg">
+                <a href="/gamegen.html">GameGen</a>
+            </div>
+            <div>
+                <i class="fa-solid fa-newspaper"></i>
+                <a href="/noticias.html">Noticias</a>
+            </div>
+            <div>
+                <i class="fa-solid fa-envelope"></i>
+                <a href="/contacto.html">¿Quiénes somos?</a>
+            </div>
+        </navbar>
+    </header>
+    
+    <!-- Cuerpo (body) -->
+    <maincontainer>
+    <main>
+        <h1>Conciertos GameGen11</h1>
+        <p style="font-size: 20px; font-weight: 700;">¡Vuelve a vivir la magia de la música de videojuegos en directo!</p>
+        <p>Disfruta de dos conciertos que darán tanto el pistoletazo de salida como el broche final del evento, ofrecidos por la Orquesta Virtual Soul y la Orquesta URJC respectivamente.</p>
+
+        <h1>Concierto de Apertura</h1>
+        <img src="/images/gamegen11/g11-concierto-apertura.jpeg" class="main">
+        <p>Ofrecido por la Orquesta Virtual Soul, y como parte de la gala de apertura, se interpretarán temas de sagas como Zelda, Hollow Knight o Animal Crossing. Así, dará comienzo la GameGen.</p>
+        <h4>Cuándo: Comienzo a las 15:30.</h4>
+        <h4>Dónde: Aula Magna del Aulario 3.</h4>
+        <a href="https://maps.app.goo.gl/Zp7W8PXCEtsYACgEA"  class="btn"> <i class="fa-solid fa-location-dot"></i> Consulta aquí la ubicación.</a><br>
+
+        <h1>Concierto de Clausura</h1>
+        <img src="/images/gamegen11/g11-concierto-clausura.jpg" class="main">
+        <p>Como cierre de la gala de clausura del evento, la Orquesta URJC (dirigida por Gemma Camps Galmés) interpretará una selección de temas arreglados para este evento y adaptados para una orquesta. El repertorio incluye temas de Tetris, Undertale y Hollow Knight: Silksong, entre otros.</p>
+        <h4>Cuándo: Comienzo a las 17:00</h4>
+        <h4>Dónde: Salón de Actos del edificio de rectorado</h4>
+        <a href="https://maps.app.goo.gl/acBkznqVqocByEzFA"  class="btn"> <i class="fa-solid fa-location-dot"></i> Consulta aquí la ubicación.</a><br>
+
+        <h1>Una vez pasado el evento, se adjuntarán videos de ambos conciertos aquí.</h1>
+    </main>
+    
+    <sidebar>
+        <h2><i class="fa-brands fa-instagram"></i> Últimas publicaciones</h2>
+                <div class="sk-instagram-feed" data-embed-id="25735302"></div><script src="https://widgets.sociablekit.com/instagram-feed/widget.js" defer></script>
+    </sidebar>
+    </maincontainer>
+    
+    <!-- Pie de página (footer) -->
+    <footer>
+        <p>Virtual Soul | <span id="currentYear"></span></p>
+        <a href="https://twitter.com/virtual_souls" class="icon"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="https://bsky.app/profile/virtual-soul.bsky.social" class="icon"><i class="fa-brands fa-bluesky"></i></a>
+        <a href="https://www.instagram.com/virtualsoulurjc" class="icon"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://www.tiktok.com/@virtual_souls" class="icon"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="https://www.twitch.tv/virtualsoulvs" class="icon"><i class="fa-brands fa-twitch"></i></a>
+        <a href="https://www.youtube.com/channel/UCQq-Bo6SOfQBf6mDu0MTEeA" class="icon"><i class="fa-brands fa-youtube"></i></a>
+        <p></p>
+    </footer>
+    
+    <!-- Script para obtener el año actual -->
+    <script>
+        var currentYear = new Date().getFullYear();
+        document.getElementById("currentYear").textContent = currentYear;
+    </script>
+    
+</body>
+</html>

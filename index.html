@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang=es>
+
+<head>
+
+    <!-- Página Web de Virtual Soul -->
+    <!-- Por Alejandro Vargas (Alexvar), 21 de septiembre de 2025 -->
+    <!-- NOTA A LOS FUTUROS WEBDEVS: He intentado hacer que el código de la página web sea lo más
+         legible y entendible posible. Sin embargo, si surge alguna duda con respecto al funcionamiento
+         de alguna de las secciones, no dudéis en contactarme :) -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio | Virtual Soul</title>
+    <link rel="icon" type="image/png" href="/images/main/logovirtual_sq.png"> 
+    <link rel="stylesheet" type="text/css" href="/style.css?v=1.1.5">
+    <link rel="stylesheet" type="text/css" href="/slideshow.css">
+    <script src="https://kit.fontawesome.com/ad7fb6d33f.js" crossorigin="anonymous"></script>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bsky-embed/dist/bsky-embed.es.js" async></script>
+
+</head>
+
+<body>
+
+    <!-- Cabecera (header; incluye barra de navegación) -->
+    <header>
+        <img src="/images/main/logovirtual.png" style="filter: drop-shadow(8px 8px 6px black);">
+        <navbar>
+            <div>
+                <i class="fa-solid fa-house"></i>
+                <a href="/index.html">Inicio</a>
+            </div>
+            <div>
+                <img src="/images/main/gamegen-icon.svg">
+                <a href="/gamegen.html">GameGen</a>
+            </div>
+            <div>
+                <i class="fa-solid fa-newspaper"></i>
+                <a href="/noticias.html">Noticias</a>
+            </div>
+            <div>
+                <i class="fa-solid fa-envelope"></i>
+                <a href="/contacto.html">¿Quiénes somos?</a>
+            </div>
+        </navbar>
+    </header>
+    
+    <!-- Sección principal (main) -->
+    <main class="index">
+
+        <img class="title_desktop" src="/images/main/title.png" style="width: 100%">
+        <img class="title_mobile" src="/images/main/title_mobile.png" style="width: 100%">
+
+        <div class="herocontainer">
+
+            <a href="/contacto.html" class="elem1">
+                <img src="/images/main/hero_main.png">
+            </a>
+            <a href="https://main.orquestavs.workers.dev/" class="elem2">
+                <img src="/images/main/hero_musica.png">
+            </a>
+            <a href="/cineforum.html" class="elem3">
+                <img src="/images/main/hero_cineforum.png">
+            </a>
+            <a href="/gamegen.html" class="elem4">
+                <img src="/images/main/hero_gamegen.png">
+            </a>
+            <a href="/gamegen11.html" class="elem5">
+                <img src="/images/main/hero_gamegen11.png">
+            </a>
+            <a href="/jueguitos.html" class="elem6">
+                <img src="/images/main/hero_jueguitos.png">
+            </a>
+    
+        </div>
+
+        <div class="below">
+            <a href="/eventos.html" class="left">
+                <img src="/images/main/hero_eventos.png">
+            </a>
+            <a href="/noticias.html" class="right">
+                <img src="/images/main/hero_articulos.png">
+            </a>
+        </div>
+
+        <secondary>
+
+            <leftcont>
+                <h2><i class="fa-brands fa-instagram"></i> Últimas publicaciones</h2>
+                <div class="sk-instagram-feed" data-embed-id="25735302"></div><script src="https://widgets.sociablekit.com/instagram-feed/widget.js" defer></script>
+            </leftcont>
+                
+        </secondary>
+
+    </main>
+    
+    <!-- Pie de página (footer) -->
+    <footer>
+        <p>Virtual Soul | <span id="currentYear"></span></p>
+        <a href="https://twitter.com/virtual_souls" class="icon"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="https://bsky.app/profile/virtual-soul.bsky.social" class="icon"><i class="fa-brands fa-bluesky"></i></a>
+        <a href="https://www.instagram.com/virtualsoulurjc" class="icon"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://www.tiktok.com/@virtual_souls" class="icon"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="https://www.twitch.tv/virtualsoulvs" class="icon"><i class="fa-brands fa-twitch"></i></a>
+        <a href="https://www.youtube.com/channel/UCQq-Bo6SOfQBf6mDu0MTEeA" class="icon"><i class="fa-brands fa-youtube"></i></a>
+        <p></p>
+    </footer>
+    
+    <!-- Script para obtener el año actual -->
+    <script>
+        var currentYear = new Date().getFullYear();
+        document.getElementById("currentYear").textContent = currentYear;
+    </script>
+    
+</body>
+</html>

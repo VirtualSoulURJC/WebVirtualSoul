@@ -1,0 +1,136 @@
+/* Paleta de colores.
+   Se declaran como variables dentro de esta sección (:root)
+   precedidas por dos guiones. Para llamarlas se usa
+   var(--nombrevariable). */
+
+:root {
+    --col1b: #1F020E;
+    --col2b: #471025;
+    --col3b: #6E1F3D;
+    --col4b: #962D54;
+    --test: #FF00FF;
+}
+
+/* Contenedor global (la posición relativa es necesaria para los botones) */
+
+.container {
+    box-sizing: border-box;
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+    max-width: 800px;
+}
+
+/* Imágenes */
+
+img.slideshow {
+    width: 100%;
+}
+
+/* Contenedor de imágenes. Oculta imágenes por defecto.
+   Las imágenes se muestran recortadas a 16:9
+   9/16 = 0.5625 = 56.25% (alto) de 100% (ancho) */
+
+.mySlides {
+    width: 100%;
+    height: 0;
+    padding-bottom: 56.25%;
+    box-sizing: border-box;
+    overflow: hidden;
+    display: none;
+}
+
+/* Cambiar el cursor cuando se pase por encima de las miniaturas
+   pasa de flechita a dedo apuntando (icono para los clicables) */
+
+.cursor {
+    box-sizing: border-box;
+    cursor: pointer;
+}
+
+/* Botones para avanzar/retroceder imagen */
+
+.prev,
+.next {
+    box-sizing: border-box;
+    cursor: pointer;
+    position: absolute;
+    top: 40%;
+    width: auto;
+    padding: 16px;
+    margin-top: -30px;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    border-radius: 0 3px 3px 0;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+/* Posicionar el botón de siguiente imagen a la derecha */
+
+.next {
+    right: 0;
+    border-radius: 3px 0 0 3px;
+}
+
+/* Fondo oscuro semitransparente en flechas */
+
+.prev:hover,
+.next:hover {
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+/* Contenedor para pie de foto */
+
+.caption-container {
+    box-sizing: border-box;
+    text-align: center;
+    background-color: var(--col2b);
+    padding: 2px 16px;
+    color: white;
+}
+
+.row:after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+/* Seis columnas de un lado a otro */
+
+.column {
+    box-sizing: border-box;
+    float: left;
+    width: 16.66%;
+}
+
+/* Contenedor para las miniaturas. Incluye efecto de transparencia.
+   Aún no he conseguido que las miniaturas también
+   tengan una relación de aspecto fija de 16:9 */
+
+.demo {
+    height: 70px;
+    box-sizing: border-box;
+    opacity: 0.4;
+}
+
+.active,
+.demo:hover {
+    opacity: 1;
+}
+
+/* Cambiar el tamaño de la galería y miniaturas cuando se ve en móvil */
+/* Esto último alivia más o menos el problema de los 16:9 */
+
+@media only screen and (max-width: 859px) {
+    
+    .container {
+        width: 100%;
+        max-width: none;
+    }
+    
+    .demo {
+        height: 55px;
+    }
+}
