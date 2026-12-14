@@ -134,6 +134,8 @@ a {
 img.main {
     width: 85%;
     max-width: 600px;
+    display: block;
+    margin: auto;
 }
 
 /* Párrafos */
